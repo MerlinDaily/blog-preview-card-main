@@ -27,6 +27,7 @@ Users should be able to:
 ### Screenshot
 
 ![Mobile view](/screenshots/mobile-375px.png)
+
 ![Desktop view](/screenshots/desktop-1440px.png)
 
 ### Links
