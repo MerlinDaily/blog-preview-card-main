@@ -1,7 +1,7 @@
 $yellow: hsl(47, 88%, 63%);
 $white: hsl(0, 0%, 100%);
-$darkGrey: hsl(0, 0%, 42%);
-$lightGrey: hsl(0, 0%, 7%);
+$lightGrey: hsl(0, 0%, 42%);
+$darkGrey: hsl(0, 0%, 7%);
 
 @mixin flexCenter($direction) {
 	display: flex;
@@ -10,66 +10,102 @@ $lightGrey: hsl(0, 0%, 7%);
 	align-items: center;
 }
 
+@font-face {
+	font-family: "Figtree";
+	src: url("/assets/fonts/Figtree-VariableFont_wght.ttf") format(truetype);
+}
+
 * {
 	box-sizing: border-box;
 	margin: 0;
 	padding: 0;
-}
-
-@font-face {
-	font-family: "myFont";
-	src: url("assets/fonts/static/Figtree-Medium.ttf ") format("ttf");
-	font-weight: 500;
+	font-family: "Figtree";
 }
 
 body {
 	@include flexCenter(column);
 	width: 100vw;
 	height: 100vh;
-
 	background-color: $yellow;
-	font-family: "myFont";
 }
 
 .container {
-	flex-wrap: wrap;
+	// flex-wrap: wrap;
+	width: 87.2%;
 	max-width: 20.4375rem;
-	width: 86%;
 	margin: 0 auto;
-	padding: 1rem 1rem 2.5rem;
-	border-radius: 1em;
-	text-align: center;
+	padding: 1.5rem;
+	border-radius: 1.25rem;
+	box-shadow: 0.5em 0.5em;
+	text-align: left;
 	background-color: $white;
+
+	&__img {
+		border-radius: 0.625rem;
+		display: flex;
+		margin-bottom: 1.5rem;
+		width: 100%;
+	}
 }
 
 .container__content {
-	font-family: "myFont";
-
 	.category {
 		background-color: $yellow;
-		font-weight: bold;
+		font-size: 0.75rem;
+		margin-bottom: 1rem;
+		font-weight: 800;
+		padding: 0.25rem 0.75rem;
+		border-radius: 0.25rem;
+		border: none;
 	}
 
 	.publish {
-		font-size: 0.875rem;
+		font-size: 0.75rem;
+		margin-bottom: 1rem;
 	}
 
 	.title {
-		font-size: 2rem;
+		font-size: 1.25rem;
 		font-weight: 800;
+		margin-bottom: 1rem;
+
+		&:hover {
+			color: $yellow;
+			cursor: pointer;
+		}
 	}
 
 	.description {
+		margin-bottom: 0.875rem;
+		font-size: 0.875rem;
+		line-height: 1.5;
 		color: $lightGrey;
 	}
 
+	a {
+		text-decoration: none;
+	}
+
 	.author {
-		font-weight: bold;
+		display: flex;
+		align-items: center;
+
+		img {
+			width: 2rem;
+			margin-right: 0.75rem;
+			border-radius: 50%;
+		}
+
+		p {
+			font-weight: 800;
+			color: $darkGrey;
+		}
 	}
 }
 
-// @media (min-width: 23.75rem) {
-// 	.container {
-// 		width: 20.1563rem;
-// 	}
-// }
+// breakpoint: 376px
+@media (min-width: 23.5rem) {
+	.container {
+		width: 20.4375rem;
+	}
+}
