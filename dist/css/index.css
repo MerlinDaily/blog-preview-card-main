@@ -76,6 +76,10 @@ body {
   font-weight: 800;
   color: hsl(0, 0%, 7%);
 }
+.container__content .author p:hover {
+  color: hsl(47, 88%, 63%);
+  cursor: pointer;
+}
 
 @media (min-width: 23.5rem) {
   .container {
